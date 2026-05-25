@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fossa HC | Site Oficial</title>
+    <style>
+        /* Estilos Gerais */
+        body {
+            background-color: #050505; /* Preto predominante */
+            color: #e0e0e0;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            background-color: #000000;
+            text-align: center;
+            padding: 80px 20px;
+            border-bottom: 3px solid #222;
+        }
+
+        header h1 {
+            font-size: 4rem;
+            margin: 0;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            color: #ffffff;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #888;
+            margin-top: 10px;
+        }
+
+        /* Container Principal */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Seções */
+        .section {
+            margin-bottom: 60px;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 2rem;
+            text-transform: uppercase;
+            border-bottom: 2px solid #333;
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-bottom: 30px;
+        }
+
+        /* Imagens e Player */
+        .image-placeholder {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #333;
+            margin-bottom: 20px;
+        }
+
+        .bandcamp-embed {
+            margin-top: 20px;
+            width: 100%;
+            max-width: 700px;
+            height: 400px; /* Ajuste conforme o player gerado no Bandcamp */
+            border: 0;
+        }
+
+        /* Botões e Links */
+        a {
+            color: #ffffff;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #666;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            border: 2px solid #ffffff;
+            text-transform: uppercase;
+            font-weight: bold;
+            margin: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #ffffff;
+            color: #000000;
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #000;
+            font-size: 0.9rem;
+            color: #555;
+            border-top: 1px solid #222;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Fossa HC</h1>
+        <p>Defensor da Moral</p>
+    </header>
+
+    <div class="container">
+        
+        <section class="section" id="sobre">
+            <h2>A Banda</h2>
+            <img src="https://www.instagram.com/p/DXK3lHFmH1U/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" alt="Foto da banda Fossa HC" class="image-placeholder">
+            <p>Hardcore direto ao ponto. Ouça nosso último lançamento "Defensor da Moral".</p>
+        </section>
+
+        <section class="section" id="musica">
+            <h2>Ouça Agora</h2>
+            <p>Apoie a banda comprando ou ouvindo nosso material no Bandcamp.</p>
+            
+            <iframe class="bandcamp-embed" src="COLE_O_LINK_DO_IFRAME_DO_BANDCAMP_AQUI" fallback="Player do Bandcamp"></iframe>
+            
+            <br>
+            <a href="https://fossahc.bandcamp.com/album/defensor-da-moral" target="_blank" class="btn">Acessar Bandcamp Oficial</a>
+        </section>
+
+        <section class="section" id="contato">
+            <h2>Siga a Fossa</h2>
+            <p>Acompanhe os corres, shows e novidades no nosso Instagram.</p>
+            <a href="https://www.instagram.com/fossa.hc/" target="_blank" class="btn">@fossa.hc no Instagram</a>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Fossa HC. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
